@@ -1,3 +1,5 @@
-Welcome to the **ipiti-haiku** wiki!
+# Welcome to the **ipiti-haiku** wiki!
 ***
 
+## Standads
+* [Commit Tags](Commit-Tags)
